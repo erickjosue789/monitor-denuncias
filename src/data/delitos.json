@@ -1,0 +1,236 @@
+[
+  {
+    "id": 1,
+    "tipo": "Robo",
+    "descripcion": "Robo a mano armada en comercio local",
+    "ubicacion": {
+      "lat": -2.1894,
+      "lng": -79.8855,
+      "direccion": "Av. 9 de Octubre, Guayaquil"
+    },
+    "fecha": "2025-08-03T10:30:00Z",
+    "estado": "Reportado",
+    "severidad": "Alta"
+  },
+  {
+    "id": 2,
+    "tipo": "Extorsión",
+    "descripcion": "Extorsión telefónica a comerciante",
+    "ubicacion": {
+      "lat": -2.1709,
+      "lng": -79.9224,
+      "direccion": "Malecón 2000, Guayaquil"
+    },
+    "fecha": "2025-08-03T11:15:00Z",
+    "estado": "En investigación",
+    "severidad": "Alta"
+  },
+  {
+    "id": 3,
+    "tipo": "Sicariato",
+    "descripcion": "Intento de sicariato en zona comercial",
+    "ubicacion": {
+      "lat": -2.1537,
+      "lng": -79.8887,
+      "direccion": "Centro Comercial San Marino, Guayaquil"
+    },
+    "fecha": "2025-08-03T09:45:00Z",
+    "estado": "En investigación",
+    "severidad": "Alta"
+  },
+  {
+    "id": 4,
+    "tipo": "Asesinato",
+    "descripcion": "Homicidio en sector residencial",
+    "ubicacion": {
+      "lat": -2.1045,
+      "lng": -79.8967,
+      "direccion": "Ciudadela Kennedy, Guayaquil"
+    },
+    "fecha": "2025-08-03T08:20:00Z",
+    "estado": "Reportado",
+    "severidad": "Alta"
+  },
+  {
+    "id": 5,
+    "tipo": "Secuestro",
+    "descripcion": "Secuestro express en vía principal",
+    "ubicacion": {
+      "lat": -2.0969,
+      "lng": -79.9059,
+      "direccion": "Av. Francisco de Orellana, Guayaquil"
+    },
+    "fecha": "2025-08-03T07:30:00Z",
+    "estado": "Resuelto",
+    "severidad": "Alta"
+  },
+  {
+    "id": 6,
+    "tipo": "Estafa",
+    "descripcion": "Estafa bancaria por teléfono",
+    "ubicacion": {
+      "lat": -2.1333,
+      "lng": -79.8833,
+      "direccion": "Urdesa Central, Guayaquil"
+    },
+    "fecha": "2025-08-03T12:00:00Z",
+    "estado": "Reportado",
+    "severidad": "Media"
+  },
+  {
+    "id": 7,
+    "tipo": "Robo",
+    "descripcion": "Robo de vehículo en estacionamiento",
+    "ubicacion": {
+      "lat": -2.0633,
+      "lng": -79.9039,
+      "direccion": "Entre Ríos, Samborondón"
+    },
+    "fecha": "2025-08-03T14:30:00Z",
+    "estado": "Reportado",
+    "severidad": "Media"
+  },
+  {
+    "id": 8,
+    "tipo": "Extorsión",
+    "descripcion": "Amenazas extorsivas a empresa local",
+    "ubicacion": {
+      "lat": -2.0789,
+      "lng": -79.9167,
+      "direccion": "Vía Samborondón, Samborondón"
+    },
+    "fecha": "2025-08-03T13:45:00Z",
+    "estado": "En investigación",
+    "severidad": "Alta"
+  },
+  {
+    "id": 9,
+    "tipo": "Estafa",
+    "descripcion": "Fraude con tarjeta de crédito",
+    "ubicacion": {
+      "lat": -2.1456,
+      "lng": -79.8678,
+      "direccion": "Las Peñas, Guayaquil"
+    },
+    "fecha": "2025-08-03T16:00:00Z",
+    "estado": "Reportado",
+    "severidad": "Baja"
+  },
+  {
+    "id": 10,
+    "tipo": "Robo",
+    "descripcion": "Robo en transporte público",
+    "ubicacion": {
+      "lat": -2.1678,
+      "lng": -79.9056,
+      "direccion": "Terminal Terrestre, Guayaquil"
+    },
+    "fecha": "2025-08-03T17:20:00Z",
+    "estado": "Resuelto",
+    "severidad": "Media"
+  },
+  {
+    "id": 11,
+    "tipo": "Sicariato",
+    "descripcion": "Amenaza de sicariato reportada",
+    "ubicacion": {
+      "lat": -2.1234,
+      "lng": -79.8945,
+      "direccion": "Alborada, Guayaquil"
+    },
+    "fecha": "2025-08-03T18:10:00Z",
+    "estado": "En investigación",
+    "severidad": "Alta"
+  },
+  {
+    "id": 12,
+    "tipo": "Secuestro",
+    "descripcion": "Intento de secuestro en zona escolar",
+    "ubicacion": {
+      "lat": -2.0856,
+      "lng": -79.9278,
+      "direccion": "La Puntilla, Samborondón"
+    },
+    "fecha": "2025-08-03T15:30:00Z",
+    "estado": "Reportado",
+    "severidad": "Alta"
+  },
+  {
+    "id": 13,
+    "tipo": "Estafa",
+    "descripcion": "Estafa inmobiliaria por internet",
+    "ubicacion": {
+      "lat": -2.1567,
+      "lng": -79.8723,
+      "direccion": "Cerro del Carmen, Guayaquil"
+    },
+    "fecha": "2025-08-03T19:45:00Z",
+    "estado": "Reportado",
+    "severidad": "Media"
+  },
+  {
+    "id": 14,
+    "tipo": "Asesinato",
+    "descripcion": "Homicidio en disputa territorial",
+    "ubicacion": {
+      "lat": -2.1889,
+      "lng": -79.8634,
+      "direccion": "Bastión Popular, Guayaquil"
+    },
+    "fecha": "2025-08-03T20:15:00Z",
+    "estado": "En investigación",
+    "severidad": "Alta"
+  },
+  {
+    "id": 15,
+    "tipo": "Robo",
+    "descripcion": "Robo a vivienda en madrugada",
+    "ubicacion": {
+      "lat": -2.0734,
+      "lng": -79.9123,
+      "direccion": "Ciudad Celeste, Samborondón"
+    },
+    "fecha": "2025-08-03T02:30:00Z",
+    "estado": "Reportado",
+    "severidad": "Media"
+  },
+  {
+    "id": 16,
+    "tipo": "Extorsión",
+    "descripcion": "Llamadas extorsivas a familia",
+    "ubicacion": {
+      "lat": -2.1123,
+      "lng": -79.8845,
+      "direccion": "Mapasingue, Guayaquil"
+    },
+    "fecha": "2025-08-03T21:00:00Z",
+    "estado": "Reportado",
+    "severidad": "Media"
+  },
+  {
+    "id": 17,
+    "tipo": "Secuestro",
+    "descripcion": "Secuestro virtual por teléfono",
+    "ubicacion": {
+      "lat": -2.0567,
+      "lng": -79.9234,
+      "direccion": "Villa Club, Samborondón"
+    },
+    "fecha": "2025-08-03T22:30:00Z",
+    "estado": "En investigación",
+    "severidad": "Alta"
+  },
+  {
+    "id": 18,
+    "tipo": "Estafa",
+    "descripcion": "Venta fraudulenta de vehículo",
+    "ubicacion": {
+      "lat": -2.1445,
+      "lng": -79.8767,
+      "direccion": "Sauces, Guayaquil"
+    },
+    "fecha": "2025-08-03T23:15:00Z",
+    "estado": "Reportado",
+    "severidad": "Baja"
+  }
+]

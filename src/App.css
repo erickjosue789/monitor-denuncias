@@ -1,0 +1,461 @@
+/* Futuristic Dark Theme - Cyberpunk Style */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', 'Courier New', monospace;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #000;
+  overflow: hidden;
+  color: #00ffff;
+}
+
+.app.dark-theme {
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, #001122 0%, #000000 70%);
+}
+
+/* Cyberpunk Grid Background */
+.cyberpunk-grid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.grid-line {
+  position: absolute;
+  background: linear-gradient(90deg, transparent, rgba(0, 255, 255, 0.1), transparent);
+  animation: gridPulse 4s ease-in-out infinite;
+}
+
+.grid-line.horizontal {
+  width: 100%;
+  height: 1px;
+  left: 0;
+}
+
+.grid-line.vertical {
+  height: 100%;
+  width: 1px;
+  top: 0;
+}
+
+@keyframes gridPulse {
+  0%, 100% { opacity: 0.1; }
+  50% { opacity: 0.3; }
+}
+
+.map-view {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  z-index: 10;
+}
+
+/* Leaflet Dark Theme Customization */
+.leaflet-container {
+  background: #000 !important;
+}
+
+.leaflet-control-zoom {
+  background: rgba(0, 0, 0, 0.9) !important;
+  border: 1px solid #00ffff !important;
+  border-radius: 0 !important;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.3) !important;
+}
+
+.leaflet-control-zoom a {
+  background: rgba(0, 0, 0, 0.9) !important;
+  color: #00ffff !important;
+  border: none !important;
+  font-weight: bold !important;
+  text-shadow: 0 0 5px #00ffff !important;
+  transition: all 0.3s ease !important;
+}
+
+.leaflet-control-zoom a:hover {
+  background: rgba(0, 255, 255, 0.2) !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 10px #00ffff !important;
+}
+
+
+.leaflet-top {
+  top: 75% !important;
+}
+
+/* Cyber Info Panel */
+.cyber-info-panel {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.95) 0%, rgba(20, 20, 40, 0.98) 100%) !important;
+  backdrop-filter: blur(20px) !important;
+  border: 1px solid #00ffff !important;
+  border-radius: 0 !important;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.3) !important;
+  padding: 15px !important;
+  min-width: 180px !important;
+}
+
+.cyber-panel-content {
+  color: #00ffff;
+  font-family: 'Orbitron', monospace;
+}
+
+.panel-header-mini {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  text-align: center;
+  color: #00ffff;
+  text-shadow: 0 0 8px #00ffff;
+}
+
+.threat-level {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 0.75rem;
+  padding: 4px 0;
+}
+
+.threat-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 8px;
+  animation: statusBlink 2s infinite;
+}
+
+.threat-level.high .threat-indicator {
+  background: #ff0080;
+  box-shadow: 0 0 8px #ff0080;
+}
+
+.threat-level.medium .threat-indicator {
+  background: #ffaa00;
+  box-shadow: 0 0 8px #ffaa00;
+}
+
+.threat-level.low .threat-indicator {
+  background: #00ff80;
+  box-shadow: 0 0 8px #00ff80;
+}
+
+.threat-label {
+  flex: 1;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.threat-count {
+  font-weight: 700;
+  font-family: 'Courier New', monospace;
+}
+
+@keyframes statusBlink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0.4; }
+}
+
+/* Estilos para categorías de delitos */
+.category-level {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 0.75rem;
+  padding: 4px 0;
+}
+
+.category-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 8px;
+  animation: statusBlink 2s infinite;
+}
+
+.category-level.robo .category-indicator {
+  background: #ff0080;
+  box-shadow: 0 0 8px #ff0080;
+}
+
+.category-level.extorsion .category-indicator {
+  background: #ff3300;
+  box-shadow: 0 0 8px #ff3300;
+}
+
+.category-level.sicariato .category-indicator {
+  background: #cc0000;
+  box-shadow: 0 0 8px #cc0000;
+}
+
+.category-level.asesinato .category-indicator {
+  background: #990000;
+  box-shadow: 0 0 8px #990000;
+}
+
+.category-level.secuestro .category-indicator {
+  background: #ff6600;
+  box-shadow: 0 0 8px #ff6600;
+}
+
+.category-level.estafa .category-indicator {
+  background: #ffaa00;
+  box-shadow: 0 0 8px #ffaa00;
+}
+
+.category-label {
+  flex: 1;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.category-count {
+  font-weight: 700;
+  font-family: 'Courier New', monospace;
+}
+
+/* Cyber Center Control */
+.cyber-center-control {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.95) 0%, rgba(20, 20, 40, 0.98) 100%) !important;
+  backdrop-filter: blur(20px) !important;
+  border: 1px solid #00ffff !important;
+  border-radius: 0 !important;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.3) !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+}
+
+.cyber-center-control:hover {
+  background: linear-gradient(135deg, rgba(0, 255, 255, 0.1) 0%, rgba(0, 255, 255, 0.2) 100%) !important;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.5) !important;
+}
+
+.center-button {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: #00ffff;
+  font-family: 'Orbitron', monospace;
+}
+
+.center-icon {
+  font-size: 1.2rem;
+  text-shadow: 0 0 8px #00ffff;
+}
+
+.center-label {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Cyber Popup Styles */
+.cyber-popup .leaflet-popup-content-wrapper {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.98) 0%, rgba(20, 20, 40, 0.98) 100%) !important;
+  backdrop-filter: blur(25px) !important;
+  border: 2px solid #00ffff !important;
+  border-radius: 0 !important;
+  box-shadow: 
+    0 0 30px rgba(0, 255, 255, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+  font-family: 'Orbitron', monospace !important;
+}
+
+.cyber-popup .leaflet-popup-tip {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.98) 0%, rgba(20, 20, 40, 0.98) 100%) !important;
+  border: 2px solid #00ffff !important;
+}
+
+.cyber-popup .leaflet-popup-close-button {
+  color: #ff0080 !important;
+  font-size: 20px !important;
+  font-weight: bold !important;
+  padding: 8px !important;
+  transition: all 0.3s ease !important;
+  text-shadow: 0 0 8px #ff0080 !important;
+  top: 7px !important;
+  right: 20px !important;
+}
+
+.cyber-popup .leaflet-popup-close-button:hover {
+  background: rgba(255, 0, 128, 0.2) !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 15px #ff0080 !important;
+}
+
+.cyber-popup-content {
+  min-width: 280px;
+  padding: 5px;
+}
+
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(0, 255, 255, 0.3);
+}
+
+.popup-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #00ffff;
+  text-shadow: 0 0 8px #00ffff;
+  letter-spacing: 1px;
+}
+
+.severity-badge {
+  padding: 4px 8px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-radius: 0;
+}
+
+.severity-badge.alta {
+  background: rgba(255, 0, 128, 0.2);
+  color: #ff0080;
+  border: 1px solid #ff0080;
+  box-shadow: 0 0 8px rgba(255, 0, 128, 0.3);
+}
+
+.severity-badge.media {
+  background: rgba(255, 170, 0, 0.2);
+  color: #ffaa00;
+  border: 1px solid #ffaa00;
+  box-shadow: 0 0 8px rgba(255, 170, 0, 0.3);
+}
+
+.severity-badge.baja {
+  background: rgba(0, 255, 128, 0.2);
+  color: #00ff80;
+  border: 1px solid #00ff80;
+  box-shadow: 0 0 8px rgba(0, 255, 128, 0.3);
+}
+
+.popup-body {
+  margin-bottom: 15px;
+}
+
+.info-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+  gap: 3px;
+}
+
+.info-label {
+  font-size: 0.75rem;
+  color: rgba(0, 255, 255, 0.7);
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.info-value {
+  font-size: 0.85rem;
+  color: #ffffff;
+  line-height: 1.4;
+}
+
+.status-value {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.status-value.reportado {
+  color: #ff0080;
+  text-shadow: 0 0 5px #ff0080;
+}
+
+.status-value.en-investigacion {
+  color: #ffaa00;
+  text-shadow: 0 0 5px #ffaa00;
+}
+
+.status-value.resuelto {
+  color: #00ff80;
+  text-shadow: 0 0 5px #00ff80;
+}
+
+.popup-footer {
+  padding-top: 10px;
+  border-top: 1px solid rgba(0, 255, 255, 0.3);
+  text-align: center;
+}
+
+.event-id {
+  font-size: 0.7rem;
+  color: rgba(0, 255, 255, 0.6);
+  font-family: 'Courier New', monospace;
+  letter-spacing: 2px;
+}
+
+/* Attribution customization */
+.leaflet-control-attribution {
+  background: rgba(0, 0, 0, 0.8) !important;
+  color: rgba(0, 255, 255, 0.6) !important;
+  border: 1px solid rgba(0, 255, 255, 0.2) !important;
+  border-radius: 0 !important;
+  font-size: 0.7rem !important;
+  padding: 3px 6px !important;
+}
+
+.leaflet-control-attribution a {
+  color: #00ffff !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .cyber-info-panel {
+    min-width: 150px !important;
+    padding: 10px !important;
+  }
+  
+  .panel-header-mini {
+    font-size: 0.7rem;
+  }
+  
+  .threat-level {
+    font-size: 0.7rem;
+  }
+  
+  .cyber-popup-content {
+    min-width: 240px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cyber-info-panel {
+    min-width: 120px !important;
+    padding: 8px !important;
+  }
+  
+  .cyber-popup-content {
+    min-width: 200px;
+  }
+  
+  .popup-title {
+    font-size: 1rem;
+  }
+}

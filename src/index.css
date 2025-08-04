@@ -1,0 +1,172 @@
+/* Cyberpunk Dark Theme - Global Styles */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Courier+Prime:wght@400;700&display=swap');
+
+:root {
+  /* Cyberpunk Color Palette */
+  --cyber-primary: #00ffff;
+  --cyber-secondary: #ff0080;
+  --cyber-accent: #ffaa00;
+  --cyber-success: #00ff80;
+  --cyber-bg-dark: #000000;
+  --cyber-bg-darker: #0a0a0a;
+  --cyber-panel: rgba(0, 0, 0, 0.95);
+  --cyber-glass: rgba(20, 20, 40, 0.98);
+  --cyber-border: rgba(0, 255, 255, 0.3);
+  --cyber-text: #ffffff;
+  --cyber-text-dim: rgba(255, 255, 255, 0.7);
+  --cyber-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background: var(--cyber-bg-dark);
+  color: var(--cyber-text);
+  font-family: 'Orbitron', 'Courier Prime', monospace;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+}
+
+#root {
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, #001122 0%, #000000 70%);
+}
+
+/* Cyberpunk scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, var(--cyber-primary), var(--cyber-secondary));
+  border-radius: 4px;
+  box-shadow: var(--cyber-shadow);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(45deg, var(--cyber-secondary), var(--cyber-primary));
+}
+
+/* Selection styling */
+::selection {
+  background: rgba(0, 255, 255, 0.3);
+  color: var(--cyber-text);
+}
+
+::-moz-selection {
+  background: rgba(0, 255, 255, 0.3);
+  color: var(--cyber-text);
+}
+
+/* Focus styles */
+*:focus {
+  outline: 2px solid var(--cyber-primary);
+  outline-offset: 2px;
+}
+
+/* Text animations */
+@keyframes textGlow {
+  0%, 100% {
+    text-shadow: 0 0 5px currentColor;
+  }
+  50% {
+    text-shadow: 0 0 15px currentColor, 0 0 25px currentColor;
+  }
+}
+
+@keyframes dataFlow {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+/* Utility classes */
+.cyber-glow {
+  animation: textGlow 2s ease-in-out infinite;
+}
+
+.cyber-text-primary {
+  color: var(--cyber-primary);
+}
+
+.cyber-text-secondary {
+  color: var(--cyber-secondary);
+}
+
+.cyber-text-accent {
+  color: var(--cyber-accent);
+}
+
+.cyber-text-success {
+  color: var(--cyber-success);
+}
+
+/* Loading states */
+.cyber-loading {
+  position: relative;
+  overflow: hidden;
+}
+
+.cyber-loading::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent, rgba(0, 255, 255, 0.3), transparent);
+  animation: dataFlow 2s infinite;
+}
+
+/* Responsive typography */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+    letter-spacing: 0.3px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 13px;
+    letter-spacing: 0.2px;
+  }
+}
+
+/* Print styles */
+@media print {
+  * {
+    background: white !important;
+    color: black !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+}
